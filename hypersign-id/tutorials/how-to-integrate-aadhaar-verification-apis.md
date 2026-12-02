@@ -1,5 +1,15 @@
 # How to Integrate Aadhaar Verification APIs?
 
+> **⚠️ Aadhaar OTP verification is temporarily unavailable**
+>
+> The Aadhaar OTP service (`POST /aadhaar/otp/generate`) is currently down, so OTPs cannot be sent and `POST /aadhaar/otp/verify` cannot be completed.
+>
+> **Please use Aadhaar QR verification (`POST /aadhaar/qr/verify`) instead.** Pass the Aadhaar Secure QR string in `qrString`. It returns the same `aadhaarData` fields as the OTP flow, including the holder's photo for Face Match.
+>
+> We'll update this notice when OTP verification is restored.
+
+
+
 Hypersign's **Compliant Aadhaar Verification APIs** enable organizations to securely verify an individual's Aadhaar identity while supporting modern privacy and compliance requirements.
 
 The platform provides multiple verification methods that can be used independently or combined to achieve the desired level of identity assurance:
