@@ -303,24 +303,25 @@ The Aadhaar photograph can be obtained from either:
 
 ## Aadhaar Data Returned Through API
 
-| Field             | Type   | Description                                                                                                                              |
-| ----------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| `referenceId`     | string | Masked Aadhaar reference identifier.                                                                                                     |
-| `name`            | string | Full name of the Aadhaar holder.                                                                                                         |
-| `dob`             | string | Date of birth.                                                                                                                           |
-| `gender`          | string | Gender (`M`, `F`, or `O`).                                                                                                               |
-| `careOf`          | string | Parent, spouse, or guardian name.                                                                                                        |
-| `house`           | string | House or building name/number.                                                                                                           |
-| `street`          | string | Street or road name.                                                                                                                     |
-| `landmark`        | string | Nearby landmark.                                                                                                                         |
-| `villageTownCity` | string | Village, town, or city.                                                                                                                  |
-| `postOffice`      | string | Post office name.                                                                                                                        |
-| `subDistrict`     | string | Sub-district or Taluk.                                                                                                                   |
-| `district`        | string | District name.                                                                                                                           |
-| `state`           | string | State or Union Territory.                                                                                                                |
-| `pincode`         | string | Postal PIN code.                                                                                                                         |
-| `mobileHash`      | string | Masked representation of the Aadhaar-linked mobile number.                                                                               |
-| `jpegImage`       | string | Base64-encoded photograph of the Aadhaar holder. This image can be passed directly to the **Face Match API** for biometric verification. |
+| Field               | Type           | Description                                                                                                                                                                                        |
+| ------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `referenceId`       | string         | Masked Aadhaar reference identifier.                                                                                                                                                               |
+| `name`              | string         | Full name of the Aadhaar holder.                                                                                                                                                                   |
+| `dob`               | string         | Date of birth.                                                                                                                                                                                     |
+| `gender`            | string         | Gender (`M`, `F`, or `O`).                                                                                                                                                                         |
+| `careOf`            | string         | Parent, spouse, or guardian name.                                                                                                                                                                  |
+| `house`             | string         | House or building name/number.                                                                                                                                                                     |
+| `street`            | string         | Street or road name.                                                                                                                                                                               |
+| `landmark`          | string         | Nearby landmark.                                                                                                                                                                                   |
+| `villageTownCity`   | string         | Village, town, or city.                                                                                                                                                                            |
+| `postOffice`        | string         | Post office name.                                                                                                                                                                                  |
+| `subDistrict`       | string         | Sub-district or Taluk.                                                                                                                                                                             |
+| `district`          | string         | District name.                                                                                                                                                                                     |
+| `state`             | string         | State or Union Territory.                                                                                                                                                                          |
+| `pincode`           | string         | Postal PIN code.                                                                                                                                                                                   |
+| `mobileHash`        | string \| null | Hex-encoded SHA-256 hash of the Aadhaar-linked mobile number. Present only in older-format Aadhaar Secure QR codes; `null` for current QR codes or when no mobile number is linked.                |
+| `mobileLast4Digits` | string \| null | Last 4 digits of the Aadhaar-linked mobile number. Present in current-format (V2/V3) Aadhaar Secure QR codes, which most users have; `null` for older QR codes or when no mobile number is linked. |
+| `jpegImage`         | string         | Base64-encoded photograph of the Aadhaar holder. This image can be passed directly to the **Face Match API** for biometric verification.                                                           |
 
 ## Complete Integration Examples
 
