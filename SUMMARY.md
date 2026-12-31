@@ -2,7 +2,7 @@
 
 * [💬 Welcome!](README.md)
 
-## Hypersign ID
+## <i class="fa-fingerprint">:fingerprint:</i> Hypersign ID
 
 * [Introduction](hypersign-id/introduction.md)
 * [Integrations](hypersign-id/integrations/README.md)
@@ -70,8 +70,9 @@
   * [How to Verify Users Without Any Integration?](hypersign-id/tutorials/how-to-verify-users-without-any-integration.md)
   * [How to Integrate Aadhaar Verification APIs?](hypersign-id/tutorials/how-to-integrate-aadhaar-verification-apis.md)
   * [How to Integrate PAN Verification APIs?](hypersign-id/tutorials/how-to-integrate-pan-verification-apis.md)
+  * [How to integrate consent management?](hypersign-id/tutorials/how-to-integrate-consent-management.md)
 
-## Hypersign SSI
+## <i class="fa-badge-check">:badge-check:</i> Hypersign SSI
 
 * [Introduction](hypersign-ssi/introduction.md)
 * [Setup SSI Service](hypersign-ssi/setup-ssi-service/README.md)
@@ -88,7 +89,7 @@
 * [🎰 API Playground](hypersign-ssi/api-playground.md)
 * [🏑 SSI Playground](hypersign-ssi/ssi-playground.md)
 
-## Hypersign Developer Dashboard
+## <i class="fa-gauge">:gauge:</i> Hypersign Developer Dashboard
 
 * [Service](hypersign-developer-dashboard/developer-dashboard/README.md)
   * [Managing API keys](hypersign-developer-dashboard/developer-dashboard/managing-api-keys.md)
@@ -105,7 +106,7 @@
   * [Multi factor Authentication (MFA)](hypersign-developer-dashboard/security/multi-factor-authentication-mfa.md)
 * [Onboarding](hypersign-developer-dashboard/onboarding.md)
 
-## Hypersign Identity Network
+## <i class="fa-chart-network">:chart-network:</i> Hypersign Identity Network
 
 * [Introduction](hypersign-identity-network/readme.md)
 * [Validators & Delegators](hypersign-identity-network/validator/README.md)
@@ -134,7 +135,7 @@
     * [OfflineSigner](hypersign-identity-network/developers/hid-ssi-sdk/offlinesigner.md)
 * [Blockchain & ID Explorer](https://explorer.hypersign.id/hypersign-prajna-testnet)
 
-## Core Concepts
+## <i class="fa-graduation-cap">:graduation-cap:</i> Core Concepts
 
 * [Introduction](core-concepts/introduction.md)
 * [Decentralized Identifier (DID)](core-concepts/decentralized-identifier-did/README.md)
@@ -165,7 +166,7 @@
     * [EVM based chains](core-concepts/specifications/client-specification/evm-based-chains.md)
     * [Cosmos based chains](core-concepts/specifications/client-specification/cosmos-based-chains.md)
 
-## Ecosystem
+## <i class="fa-sitemap">:sitemap:</i> Ecosystem
 
 * [Forum](https://discord.gg/2hbU9Tsw)
 * [Github](https://github.com/hypersign-protocol/)
